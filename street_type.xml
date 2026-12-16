@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (3777580 spike-07.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <relation id="897671" visible="true" version="98" changeset="191187142" timestamp="2026-10-29T10:43:03Z" user="Xavier Grand-Louis" uid="24087234">
+  <member type="node" ref="1668655163" role="admin_centre"/>
+  <member type="way" ref="511525413" role="outer"/>
+  <member type="way" ref="483089057" role="outer"/>
+  <member type="way" ref="119760447" role="outer"/>
+  <member type="way" ref="57400963" role="outer"/>
+  <member type="way" ref="56103473" role="outer"/>
+  <member type="way" ref="664678407" role="outer"/>
+  <member type="way" ref="233349286" role="outer"/>
+  <member type="way" ref="665264021" role="outer"/>
+  <member type="way" ref="665264019" role="outer"/>
+  <member type="way" ref="693915361" role="outer"/>
+  <member type="way" ref="665440713" role="outer"/>
+  <member type="way" ref="237115734" role="outer"/>
+  <member type="way" ref="233306085" role="outer"/>
+  <member type="way" ref="56459973" role="outer"/>
+  <member type="way" ref="56140623" role="outer"/>
+  <member type="way" ref="56140624" role="outer"/>
+  <member type="way" ref="258167101" role="outer"/>
+  <member type="way" ref="258167095" role="outer"/>
+  <member type="way" ref="238314737" role="outer"/>
+  <member type="way" ref="131666099" role="outer"/>
+  <member type="way" ref="233301380" role="outer"/>
+  <member type="way" ref="87300734" role="outer"/>
+  <member type="way" ref="233233241" role="outer"/>
+  <member type="way" ref="233102257" role="outer"/>
+  <member type="way" ref="636339212" role="outer"/>
+  <member type="way" ref="233265704" role="outer"/>
+  <member type="way" ref="636339198" role="outer"/>
+  <member type="way" ref="87806314" role="outer"/>
+  <member type="way" ref="975072730" role="outer"/>
+  <member type="way" ref="89410813" role="outer"/>
+  <member type="way" ref="975072734" role="outer"/>
+  <member type="way" ref="233219650" role="outer"/>
+  <member type="way" ref="975072740" role="outer"/>
+  <member type="way" ref="551062837" role="outer"/>
+  <member type="way" ref="975072737" role="outer"/>
+  <member type="way" ref="87196444" role="outer"/>
+  <member type="way" ref="233218945" role="outer"/>
+  <member type="way" ref="1198742568" role="outer"/>
+  <member type="way" ref="233168037" role="outer"/>
+  <member type="way" ref="551078480" role="outer"/>
+  <member type="way" ref="690530358" role="outer"/>
+  <member type="way" ref="121997809" role="outer"/>
+  <member type="way" ref="57738649" role="outer"/>
+  <member type="way" ref="23467741" role="outer"/>
+  <member type="way" ref="694267885" role="outer"/>
+  <member type="relation" ref="3754123" role="subarea"/>
+  <member type="relation" ref="3136599" role="subarea"/>
+  <member type="relation" ref="3136656" role="subarea"/>
+  <member type="relation" ref="3135017" role="subarea"/>
+  <member type="relation" ref="3134847" role="subarea"/>
+  <member type="relation" ref="3134873" role="subarea"/>
+  <member type="relation" ref="3134191" role="subarea"/>
+  <member type="relation" ref="3134202" role="subarea"/>
+  <member type="relation" ref="3190186" role="subarea"/>
+  <member type="relation" ref="3138560" role="subarea"/>
+  <member type="relation" ref="3138576" role="subarea"/>
+  <member type="relation" ref="13111330" role="subarea"/>
+  <member type="relation" ref="13111329" role="subarea"/>
+  <member type="relation" ref="13111331" role="subarea"/>
+  <tag k="admin_level" v="8"/>
+  <tag k="boundary" v="administrative"/>
+  <tag k="coat_of_arms" v="File:Wapen van Gent.svg"/>
+  <tag k="designation" v="stad"/>
+  <tag k="name" v="Gent"/>
+  <tag k="name:as" v="Gand"/>
+  <tag k="name:bg" v="Гент"/>
+  <tag k="name:en" v="Ghent"/>
+  <tag k="name:la" v="Gandavum"/>
+  <tag k="name:nl" v="Gent"/>
+  <tag k="name:pcd" v="Gand"/>
+  <tag k="name:pl" v="Gandawa"/>
+  <tag k="name:ru" v="Гент"/>
+  <tag k="name:ur" v="گینٹ"/>
+  <tag k="name:vls" v="Gent"/>
+  <tag k="name:wa" v="Gant"/>
+  <tag k="operator" v="Stad Gent"/>
+  <tag k="ref:INS" v="44021"/>
+  <tag k="start_date" v="1977-01-01"/>
+  <tag k="type" v="boundary"/>
+  <tag k="website" v="https://stad.gent"/>
+  <tag k="wikidata" v="Q1296"/>
+  <tag k="wikipedia" v="nl:Gent"/>
+ </relation>
+</osm>
